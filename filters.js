@@ -21,22 +21,25 @@ function initFilters() {
 
   // ── Función principal de filtrado ─────────────────────
   function applyFilters() {
-    // Categorías activas
+    // Categorías activas — solo las que tienen value no vacío
     const activeCats = Array.from(catChecks)
-      .filter(c => c.checked)
-      .map(c => c.value);
+      .filter(c => c.checked && c.value && c.value.trim() !== '')
+      .map(c => c.value.trim());
 
     // Rangos de precio activos
     const activePrices = Array.from(priceChecks)
-      .filter(c => c.checked)
-      .map(c => c.value);
+      .filter(c => c.checked && c.value && c.value.trim() !== '')
+      .map(c => c.value.trim());
 
     let visible = allCards.filter(card => {
-      const cardCat   = card.dataset.cat   || '';
+      const cardCat   = (card.dataset.cat   || '').trim();
       const cardPrice = parseInt(card.dataset.price || '0', 10);
 
+      // Si no hay ninguna categoría con value definido → mostrar todo
+      const hasCatValues = Array.from(catChecks).some(c => c.value && c.value.trim() !== '');
+
       // Filtro subcategoría
-      const catOk = activeCats.length === 0 || activeCats.includes(cardCat);
+      const catOk = !hasCatValues || activeCats.length === 0 || activeCats.includes(cardCat);
 
       // Filtro precio
       let priceOk = activePrices.length === 0;
