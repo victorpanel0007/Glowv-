@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corporal – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="cat-hero" style="--ch1:#f59e0b;--ch2:#ec4899">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Corporal</p>
+    <h1>🧴 Corporal</h1>
+    <p>Cremas, splashes, iluminadores y todo lo que necesitas para una piel suave y luminosa.</p>
+  </div>
+</div>
+
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Tipo</h4>
+      <label><input type="checkbox" checked /> Cremas corporales</label>
+      <label><input type="checkbox" checked /> Splashes</label>
+      <label><input type="checkbox" checked /> Exfoliantes</label>
+      <label><input type="checkbox" checked /> Iluminadores</label>
+      <label><input type="checkbox" checked /> Crema de manos</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $10.000</label>
+      <label><input type="checkbox" /> $10.000 – $25.000</label>
+      <label><input type="checkbox" /> Más de $25.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+        <option>Más recientes</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>8</strong> productos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Splash+Ilum" alt="Splash Iluminador" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Body+Glow+✨" alt="Splash look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Splash Iluminador Corporal</h3>
+          <div class="pstars">★★★★★ <span>(11)</span></div>
+          <p class="pdesc">Aroma irresistible con un brillo sutil y elegante</p>
+          <div class="pfoot"><span class="pprice">$24.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Splash Iluminador','$24.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Splash+Corporal" alt="Splash Corporal" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Fresh+Body+💧" alt="Splash corporal look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Splash Corporal</h3>
+          <div class="pstars">★★★★★ <span>(8)</span></div>
+          <p class="pdesc">Fragancia fresca que revitaliza tu piel diariamente</p>
+          <div class="pfoot"><span class="pprice">Desde $22.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Splash Corporal','$22.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Crema+Corp" alt="Crema Corporal" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Soft+Skin+🧴" alt="Crema corporal look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Crema Corporal</h3>
+          <div class="pstars">★★★★★ <span>(15)</span></div>
+          <p class="pdesc">Hidratación duradera para una piel suave y luminosa</p>
+          <div class="pfoot"><span class="pprice">Desde $16.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Crema Corporal','$16.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Exfoliante" alt="Exfoliante Corporal" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Smooth+Skin+🌟" alt="Exfoliante look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Exfoliante Corporal</h3>
+          <div class="pstars">★★★★★ <span>(7)</span></div>
+          <p class="pdesc">Renueva la piel eliminando células muertas suavemente</p>
+          <div class="pfoot"><span class="pprice">$36.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Exfoliante Corporal','$36.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Crema+Manos" alt="Crema de Manos" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Hand+Care+🙌" alt="Crema manos look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Crema de Manos</h3>
+          <div class="pstars">★★★★★ <span>(9)</span></div>
+          <p class="pdesc">Nutre profundamente dejando manos suaves y protegidas</p>
+          <div class="pfoot"><span class="pprice">$5.400</span>
+            <button class="btn-cart" onclick="addCart(this,'Crema de Manos','$5.400')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Hidratante+Corp" alt="Hidratante Corporal" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=Velvet+Skin+💜" alt="Hidratante look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Hidratante Corporal</h3>
+          <div class="pstars">★★★★★ <span>(4)</span></div>
+          <p class="pdesc">Aporta suavidad y confort con rápida absorción</p>
+          <div class="pfoot"><span class="pprice">$19.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Hidratante Corporal','$19.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brochas – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="cat-hero" style="--ch1:#e879f9;--ch2:#f43f5e">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Brochas</p>
+    <h1>🪮 Brochas</h1>
+    <p>Sets profesionales y brochas individuales para aplicar tu maquillaje como una artista.</p>
+  </div>
+</div>
+
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Tipo</h4>
+      <label><input type="checkbox" checked /> Sets completos</label>
+      <label><input type="checkbox" checked /> Brochas faciales</label>
+      <label><input type="checkbox" checked /> Brochas para ojos</label>
+      <label><input type="checkbox" checked /> Brochas individuales</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $30.000</label>
+      <label><input type="checkbox" /> $30.000 – $100.000</label>
+      <label><input type="checkbox" /> Más de $100.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+        <option>Más recientes</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>6</strong> productos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Set+Sandía" alt="Set Brochas Sandía" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=10+Brochas+🍉" alt="Set look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Set de Brochas Sandía ×10</h3>
+          <div class="pstars">★★★★★ <span>(15)</span></div>
+          <p class="pdesc">Diez brochas esenciales para aplicar y difuminar maquillaje</p>
+          <div class="pfoot"><span class="pprice">$104.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Set Brochas Sandía','$104.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Bubblegum+×10" alt="Brochas Bubblegum" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Pro+Look+💕" alt="Bubblegum look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Kit Brochas Bubblegum ×10</h3>
+          <div class="pstars">★★★★★ <span>(11)</span></div>
+          <p class="pdesc">Diez brochas esenciales para un maquillaje profesional completo</p>
+          <div class="pfoot"><span class="pprice">$90.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Kit Bubblegum ×10','$90.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Candy+×30" alt="Brochas Candy" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=30+Brochas+🍭" alt="Candy look" />
+          <span class="ptag fav">FAVORITA</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Kit Brochas Candy ×30</h3>
+          <div class="pstars">★★★★★ <span>(8)</span></div>
+          <p class="pdesc">Treinta brochas para explorar técnicas y acabados profesionales</p>
+          <div class="pfoot"><span class="pprice">$184.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Kit Candy ×30','$184.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Sunshine+×10" alt="Brochas Sunshine" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Blend+☀️" alt="Sunshine look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Kit Brochas Sunshine ×10</h3>
+          <div class="pstars">★★★★☆ <span>(5)</span></div>
+          <p class="pdesc">Brochas versátiles para aplicar maquillaje con mayor precisión</p>
+          <div class="pfoot"><span class="pprice">$60.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Kit Sunshine ×10','$60.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/d1fae5/065f46?text=Eclipse+×10" alt="Brochas Eclipse" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/ecfdf5/047857?text=Eyes+Done+🖤" alt="Eclipse look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Kit Brochas Eclipse ×10</h3>
+          <div class="pstars">★★★★★ <span>(7)</span></div>
+          <p class="pdesc">Aplicación profesional para acabados suaves y definidos</p>
+          <div class="pfoot"><span class="pprice">$64.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Kit Eclipse ×10','$64.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

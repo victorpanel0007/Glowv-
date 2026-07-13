@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maquillaje – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- PAGE HERO -->
+<div class="cat-hero" style="--ch1:#a855f7;--ch2:#ec4899">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Maquillaje</p>
+    <h1>💄 Maquillaje</h1>
+    <p>Bases, correctores, labiales, iluminadores y todo lo que necesitas para crear cualquier look.</p>
+  </div>
+</div>
+
+<!-- FILTERS + PRODUCTS -->
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Categoría</h4>
+      <label><input type="checkbox" checked /> Bases</label>
+      <label><input type="checkbox" checked /> Correctores</label>
+      <label><input type="checkbox" checked /> Labiales</label>
+      <label><input type="checkbox" checked /> Iluminadores</label>
+      <label><input type="checkbox" checked /> Rubores</label>
+      <label><input type="checkbox" checked /> Ojos</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $15.000</label>
+      <label><input type="checkbox" /> $15.000 – $30.000</label>
+      <label><input type="checkbox" /> Más de $30.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+        <option>Más recientes</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>12</strong> productos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/7c3aed?text=Base+Mate" alt="Base Líquida Mate" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f3e8ff/6d28d9?text=Look+✨" alt="Base look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Base Líquida Mate</h3>
+          <div class="pstars">★★★★★ <span>(46)</span></div>
+          <p class="pdesc">Cobertura uniforme con acabado mate cómodo y duradero</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#f5deb3" title="Tono 1"></span>
+            <span class="pcol" style="background:#d2b48c" title="Tono 2"></span>
+            <span class="pcol" style="background:#c19a6b" title="Tono 3"></span>
+            <span class="pcol" style="background:#8b6914" title="Tono 4"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$32.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Base Líquida Mate','$32.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Corrector" alt="Corrector" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Cobertura+💫" alt="Corrector look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Corrector Líquido</h3>
+          <div class="pstars">★★★★★ <span>(30)</span></div>
+          <p class="pdesc">Cubre imperfecciones fácilmente con acabado natural impecable</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#fff8f0"></span>
+            <span class="pcol" style="background:#f5deb3"></span>
+            <span class="pcol" style="background:#d2b48c"></span>
+            <span class="pcol" style="background:#c19a6b"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$17.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Corrector Líquido','$17.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Iluminador+Rubor" alt="Iluminador Rubor Dúo" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Glow+✨" alt="Iluminador look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Iluminador y Rubor Dúo</h3>
+          <div class="pstars">★★★★☆ <span>(4)</span></div>
+          <p class="pdesc">Color y brillo combinados para un acabado radiante</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#ffd700"></span>
+            <span class="pcol" style="background:#ff9f9f"></span>
+            <span class="pcol" style="background:#dda0dd"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$20.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Iluminador y Rubor Dúo','$20.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Delineador" alt="Delineador" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Cat+Eye+🖤" alt="Delineador look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Lápiz Delineador Ojos</h3>
+          <div class="pstars">★★★★★ <span>(12)</span></div>
+          <p class="pdesc">Color intenso y aplicación suave para cualquier estilo</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#1a1a1a"></span>
+            <span class="pcol" style="background:#1e3a5f"></span>
+            <span class="pcol" style="background:#5b2c6f"></span>
+            <span class="pcol" style="background:#7d6608"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$11.600</span>
+            <button class="btn-cart" onclick="addCart(this,'Delineador Ojos','$11.600')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Aceite+Labial" alt="Aceite Labial" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Lips+💋" alt="Aceite labial look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Aceite Labial con Charm</h3>
+          <div class="pstars">★★★★★ <span>(27)</span></div>
+          <p class="pdesc">Hidratación, suavidad y un brillo espectacular en uno</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#ffb3c1"></span>
+            <span class="pcol" style="background:#ff6b9d"></span>
+            <span class="pcol" style="background:#ff4040"></span>
+            <span class="pcol" style="background:#ffa07a"></span>
+            <span class="pcol" style="background:#7b2d8b"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$19.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Aceite Labial Charm','$19.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Rubor+Satinado" alt="Rubor Satinado" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/4338ca?text=Mejillas+🌸" alt="Rubor look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Rubor Satinado</h3>
+          <div class="pstars">★★★★★ <span>(18)</span></div>
+          <p class="pdesc">Realza tus mejillas con un efecto saludable y fresco</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#ffb3c1"></span>
+            <span class="pcol" style="background:#ff8fab"></span>
+            <span class="pcol" style="background:#e8956d"></span>
+            <span class="pcol" style="background:#c9736f"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$21.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Rubor Satinado','$21.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/d1fae5/065f46?text=Esmalte" alt="Esmalte" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/ecfdf5/047857?text=Nails+💅" alt="Esmalte look" />
+          <span class="ptag sale">-15%</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Esmalte Mood Tricolor</h3>
+          <div class="pstars">★★★★☆ <span>(18)</span></div>
+          <p class="pdesc">Esmalte transparente que celebra tu pasión por Colombia</p>
+          <div class="pfoot">
+            <div><span class="pprice">$8.800</span><span class="pprice-old">$10.500</span></div>
+            <button class="btn-cart" onclick="addCart(this,'Esmalte Tricolor','$8.800')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Iluminador" alt="Iluminador Glaseado" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Glow+✨" alt="Iluminador look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Iluminador Glaseado</h3>
+          <div class="pstars">★★★★★ <span>(22)</span></div>
+          <p class="pdesc">Acabado suave y brillante que se ve fresco y natural</p>
+          <div class="pcolors">
+            <span class="pcol" style="background:#ffd700"></span>
+            <span class="pcol" style="background:#e8c8a0"></span>
+            <span class="pcol" style="background:#dda0dd"></span>
+            <span class="pcol" style="background:#f4a460"></span>
+          </div>
+          <div class="pfoot"><span class="pprice">$19.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Iluminador Glaseado','$19.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Polvo+Suelto" alt="Polvo Suelto" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Fijación+💛" alt="Polvo look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Polvo Suelto 4 en 1</h3>
+          <div class="pstars">★★★★★ <span>(9)</span></div>
+          <p class="pdesc">Sella el maquillaje y neutraliza subtonos de la piel</p>
+          <div class="pfoot"><span class="pprice">$25.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Polvo Suelto 4en1','$25.000')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /products-grid-cat -->
+  </div><!-- /cat-products -->
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

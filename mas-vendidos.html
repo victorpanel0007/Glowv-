@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Más Vendidos – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="cat-hero" style="--ch1:#f59e0b;--ch2:#ef4444">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Más Vendidos</p>
+    <h1>🔥 Más Vendidos</h1>
+    <p>Los productos más amados por nuestra comunidad. Probados, validados y adorados.</p>
+  </div>
+</div>
+
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Categoría</h4>
+      <label><input type="checkbox" checked /> Maquillaje</label>
+      <label><input type="checkbox" checked /> Skincare</label>
+      <label><input type="checkbox" checked /> Corporal</label>
+      <label><input type="checkbox" checked /> Cabello</label>
+      <label><input type="checkbox" checked /> Brochas</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $15.000</label>
+      <label><input type="checkbox" /> $15.000 – $30.000</label>
+      <label><input type="checkbox" /> Más de $30.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Mejor valorados</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>12</strong> productos más vendidos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/7c3aed?text=Base+Mate" alt="Base Mate" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f3e8ff/6d28d9?text=Look+✨" alt="Base look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Base Líquida Mate</h3>
+          <div class="pstars">★★★★★ <span>(46)</span></div>
+          <p class="pdesc">Cobertura uniforme con acabado mate cómodo y duradero</p>
+          <div class="pfoot"><span class="pprice">$32.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Base Líquida Mate','$32.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Corrector" alt="Corrector" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Cobertura+💫" alt="Corrector look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Corrector Líquido</h3>
+          <div class="pstars">★★★★★ <span>(30)</span></div>
+          <p class="pdesc">Cubre imperfecciones fácilmente con acabado natural</p>
+          <div class="pfoot"><span class="pprice">$17.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Corrector Líquido','$17.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Mystery+Box" alt="Mystery Box" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Sorpresa+🎁" alt="Mystery Box open" />
+          <span class="ptag fav">FAVORITA</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Mystery Box</h3>
+          <div class="pstars">★★★★★ <span>(52)</span></div>
+          <p class="pdesc">7 productos favoritos para tu rutina completa</p>
+          <div class="pfoot"><span class="pprice">$49.900</span>
+            <button class="btn-cart" onclick="addCart(this,'Mystery Box','$49.900')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0f2fe/0c4a6e?text=Hidratante+Perlas" alt="Hidratante Perlas" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0f9ff/0369a1?text=Glow+Skin+💧" alt="Hidratante look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Hidratante Facial con Perlas</h3>
+          <div class="pstars">★★★★★ <span>(12)</span></div>
+          <p class="pdesc">Hidratación personalizada según las necesidades de tu piel</p>
+          <div class="pfoot"><span class="pprice">$21.800</span>
+            <button class="btn-cart" onclick="addCart(this,'Hidratante con Perlas','$21.800')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Set+Brochas" alt="Set Brochas" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Pro+Brushes+🍉" alt="Brochas look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Set Brochas Sandía ×10</h3>
+          <div class="pstars">★★★★★ <span>(15)</span></div>
+          <p class="pdesc">Diez brochas esenciales para aplicar y difuminar maquillaje</p>
+          <div class="pfoot"><span class="pprice">$104.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Set Brochas Sandía','$104.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Sérum+Aloe" alt="Sérum Aloe" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Fresh+Skin+🌿" alt="Sérum look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Sérum Facial Aloe Vera</h3>
+          <div class="pstars">★★★★★ <span>(38)</span></div>
+          <p class="pdesc">Revitaliza e hidrata para una apariencia saludable</p>
+          <div class="pfoot"><span class="pprice">$19.800</span>
+            <button class="btn-cart" onclick="addCart(this,'Sérum Aloe Vera','$19.800')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

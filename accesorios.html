@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accesorios – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="cat-hero" style="--ch1:#34d399;--ch2:#0ea5e9">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Accesorios</p>
+    <h1>🛍️ Accesorios</h1>
+    <p>Espejos, tijeras, borlas y todo lo que necesitas para completar tu rutina de belleza.</p>
+  </div>
+</div>
+
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Tipo</h4>
+      <label><input type="checkbox" checked /> Espejos</label>
+      <label><input type="checkbox" checked /> Tijeras</label>
+      <label><input type="checkbox" checked /> Borlas</label>
+      <label><input type="checkbox" checked /> Parches</label>
+      <label><input type="checkbox" checked /> Kits</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $10.000</label>
+      <label><input type="checkbox" /> $10.000 – $20.000</label>
+      <label><input type="checkbox" /> Más de $20.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+        <option>Más recientes</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>6</strong> productos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Espejo+Mini" alt="Espejo Mini" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=On+the+go+🪞" alt="Espejo look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Espejo Mini</h3>
+          <div class="pstars">★★★★★ <span>(8)</span></div>
+          <p class="pdesc">Ideal para retoques rápidos en cualquier momento</p>
+          <div class="pfoot"><span class="pprice">$11.800</span>
+            <button class="btn-cart" onclick="addCart(this,'Espejo Mini','$11.800')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Tijeras+Mini" alt="Tijeras Mini" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Precision+✂️" alt="Tijeras look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Tijeras Mini</h3>
+          <div class="pstars">★★★★★ <span>(5)</span></div>
+          <p class="pdesc">Precisión profesional para retoques rápidos y detalles delicados</p>
+          <div class="pfoot"><span class="pprice">$8.400</span>
+            <button class="btn-cart" onclick="addCart(this,'Tijeras Mini','$8.400')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Borlas+×4" alt="Borla Circular" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Soft+Apply+🌸" alt="Borlas look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Borla Circular ×4</h3>
+          <div class="pstars">★★★★★ <span>(6)</span></div>
+          <p class="pdesc">Aplicación uniforme para un acabado suave y natural</p>
+          <div class="pfoot"><span class="pprice">$13.800</span>
+            <button class="btn-cart" onclick="addCart(this,'Borla Circular ×4','$13.800')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Parches+Ojeras" alt="Parches Ojeras" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Under+Eye+👁️" alt="Parches look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Parches Hidrogel Ojeras</h3>
+          <div class="pstars">★★★★☆ <span>(4)</span></div>
+          <p class="pdesc">Refrescan e iluminan visiblemente el contorno ocular</p>
+          <div class="pfoot"><span class="pprice">$5.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Parches Ojeras','$5.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Kit+Roller" alt="Kit Roller" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=Roll+✨" alt="Roller look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Kit Roller Facial</h3>
+          <div class="pstars">★★★★★ <span>(9)</span></div>
+          <p class="pdesc">Masajea y revitaliza la piel mejorando su apariencia</p>
+          <div class="pfoot"><span class="pprice">$29.800</span>
+            <button class="btn-cart" onclick="addCart(this,'Kit Roller','$29.800')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

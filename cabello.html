@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabello – Glowvé Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="category.css" />
+</head>
+<body>
+<div id="site-header"></div>
+
+<div class="cat-hero" style="--ch1:#0ea5e9;--ch2:#8b5cf6">
+  <div class="container cat-hero-inner">
+    <p class="cat-breadcrumb"><a href="index.html">Inicio</a> › Cabello</p>
+    <h1>💇 Cabello</h1>
+    <p>Shampoos, acondicionadores, mascarillas y más para un cabello radiante y saludable.</p>
+  </div>
+</div>
+
+<section class="cat-section container">
+  <aside class="cat-filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <h4>Tipo</h4>
+      <label><input type="checkbox" checked /> Shampoo</label>
+      <label><input type="checkbox" checked /> Acondicionador</label>
+      <label><input type="checkbox" checked /> Mascarillas</label>
+      <label><input type="checkbox" checked /> Aceites</label>
+      <label><input type="checkbox" checked /> Accesorios</label>
+    </div>
+    <div class="filter-group">
+      <h4>Precio</h4>
+      <label><input type="checkbox" /> Menos de $15.000</label>
+      <label><input type="checkbox" /> $15.000 – $35.000</label>
+      <label><input type="checkbox" /> Más de $35.000</label>
+    </div>
+    <div class="filter-group">
+      <h4>Ordenar</h4>
+      <select class="filter-select">
+        <option>Más vendidos</option>
+        <option>Precio: menor a mayor</option>
+        <option>Precio: mayor a menor</option>
+        <option>Más recientes</option>
+      </select>
+    </div>
+  </aside>
+
+  <div class="cat-products">
+    <p class="cat-count">Mostrando <strong>6</strong> productos</p>
+    <div class="products-grid-cat">
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/e0f2fe/0c4a6e?text=Shampoo" alt="Shampoo" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0f9ff/0369a1?text=Smooth+Hair+💧" alt="Shampoo look" />
+          <span class="ptag best">BEST SELLER</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Shampoo Nutritivo</h3>
+          <div class="pstars">★★★★★ <span>(21)</span></div>
+          <p class="pdesc">Limpia suavemente mientras nutre cada hebra de cabello</p>
+          <div class="pfoot"><span class="pprice">$28.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Shampoo Nutritivo','$28.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Acondicionador" alt="Acondicionador" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=Silky+Hair+💜" alt="Acondicionador look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Acondicionador Reparador</h3>
+          <div class="pstars">★★★★★ <span>(14)</span></div>
+          <p class="pdesc">Repara el daño y devuelve la suavidad a tu cabello</p>
+          <div class="pfoot"><span class="pprice">$26.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Acondicionador','$26.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Mascarilla+Cap" alt="Mascarilla Capilar" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Deep+Repair+✨" alt="Mascarilla look" />
+          <span class="ptag new">NUEVO</span>
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Mascarilla Capilar Intensiva</h3>
+          <div class="pstars">★★★★★ <span>(9)</span></div>
+          <p class="pdesc">Hidratación profunda para cabello dañado o teñido</p>
+          <div class="pfoot"><span class="pprice">$32.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Mascarilla Capilar','$32.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <a href="#" class="pcard-img-wrap">
+          <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Aceite+Cab" alt="Aceite Capilar" />
+          <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Shine+On+🌟" alt="Aceite capilar look" />
+          <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
+        </a>
+        <div class="pcard-body">
+          <h3>Aceite Capilar Brillo</h3>
+          <div class="pstars">★★★★☆ <span>(6)</span></div>
+          <p class="pdesc">Aporta brillo y controla el frizz sin dejar sensación grasosa</p>
+          <div class="pfoot"><span class="pprice">$22.000</span>
+            <button class="btn-cart" onclick="addCart(this,'Aceite Capilar','$22.000')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>AGREGAR</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="search.js"></script>
+<script src="components.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
