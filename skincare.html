@@ -21,7 +21,7 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Tipo</h4>
       <label><input type="checkbox" checked /> Sérums</label>
       <label><input type="checkbox" checked /> Hidratantes</label>
@@ -29,19 +29,19 @@
       <label><input type="checkbox" checked /> Mascarillas</label>
       <label><input type="checkbox" checked /> Accesorios faciales</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $15.000</label>
-      <label><input type="checkbox" /> $15.000 – $30.000</label>
-      <label><input type="checkbox" /> Más de $30.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $15.000</label>
+      <label><input type="checkbox" value="mid" /> $15.000 – $30.000</label>
+      <label><input type="checkbox" value="high" /> Más de $30.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
-        <option>Más recientes</option>
+        <option value="">Más vendidos</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="new">Más recientes</option>
       </select>
     </div>
   </aside>
@@ -50,7 +50,7 @@
     <p class="cat-count">Mostrando <strong>10</strong> productos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Sérums" data-price="19800" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Sérum+Aloe" alt="Sérum Aloe Vera" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Glow+Skin+🌿" alt="Sérum look" />
@@ -66,7 +66,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Hidratantes" data-price="21800" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0f2fe/0c4a6e?text=Hidratante" alt="Hidratante Facial" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0f9ff/0369a1?text=Skin+Love+💧" alt="Hidratante look" />
@@ -83,7 +83,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Sérums" data-price="15000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/faf5ff/581c87?text=Ceramidas" alt="Sérum Ceramidas" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/4c1d95?text=Barrier+✨" alt="Ceramidas look" />
@@ -99,7 +99,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Hidratantes" data-price="25000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Noche" alt="Hidratante Noche" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Night+Repair+🌙" alt="Noche look" />
@@ -115,7 +115,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Desmaquillantes" data-price="21000" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Agua+Micelar" alt="Agua Micelar" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Clean+Skin+🫧" alt="Micelar look" />
@@ -131,7 +131,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Desmaquillantes" data-price="19000" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ecfdf5/065f46?text=Bálsamo+Desm" alt="Bálsamo Desmaquillante" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/d1fae5/047857?text=Remove+✨" alt="Bálsamo look" />
@@ -153,6 +153,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>

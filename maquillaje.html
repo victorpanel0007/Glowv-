@@ -25,7 +25,7 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Categoría</h4>
       <label><input type="checkbox" checked /> Bases</label>
       <label><input type="checkbox" checked /> Correctores</label>
@@ -34,19 +34,19 @@
       <label><input type="checkbox" checked /> Rubores</label>
       <label><input type="checkbox" checked /> Ojos</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $15.000</label>
-      <label><input type="checkbox" /> $15.000 – $30.000</label>
-      <label><input type="checkbox" /> Más de $30.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $15.000</label>
+      <label><input type="checkbox" value="mid" /> $15.000 – $30.000</label>
+      <label><input type="checkbox" value="high" /> Más de $30.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
-        <option>Más recientes</option>
+        <option value="">Más vendidos</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="new">Más recientes</option>
       </select>
     </div>
   </aside>
@@ -55,9 +55,7 @@
     <p class="cat-count">Mostrando <strong>12</strong> productos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
-        <a href="#" class="pcard-img-wrap">
-          <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/7c3aed?text=Base+Mate" alt="Base Líquida Mate" />
+      <div class="pcard" data-cat="Bases" data-price="32000" data-rating="5">
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f3e8ff/6d28d9?text=Look+✨" alt="Base look" />
           <span class="ptag best">BEST SELLER</span>
           <div class="quick-view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Vista rápida</div>
@@ -80,7 +78,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Correctores" data-price="17000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Corrector" alt="Corrector" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Cobertura+💫" alt="Corrector look" />
@@ -105,7 +103,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Iluminadores" data-price="20000" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Iluminador+Rubor" alt="Iluminador Rubor Dúo" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Glow+✨" alt="Iluminador look" />
@@ -128,7 +126,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Ojos" data-price="11600" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Delineador" alt="Delineador" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Cat+Eye+🖤" alt="Delineador look" />
@@ -153,7 +151,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Labiales" data-price="19000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Aceite+Labial" alt="Aceite Labial" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Lips+💋" alt="Aceite labial look" />
@@ -178,7 +176,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Rubores" data-price="21000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Rubor+Satinado" alt="Rubor Satinado" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/4338ca?text=Mejillas+🌸" alt="Rubor look" />
@@ -203,7 +201,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Ojos" data-price="8800" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/d1fae5/065f46?text=Esmalte" alt="Esmalte" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/ecfdf5/047857?text=Nails+💅" alt="Esmalte look" />
@@ -223,7 +221,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Iluminadores" data-price="19000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Iluminador" alt="Iluminador Glaseado" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Glow+✨" alt="Iluminador look" />
@@ -247,7 +245,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Bases" data-price="25000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Polvo+Suelto" alt="Polvo Suelto" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Fijación+💛" alt="Polvo look" />
@@ -270,6 +268,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>

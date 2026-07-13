@@ -21,7 +21,7 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Tipo</h4>
       <label><input type="checkbox" checked /> Shampoo</label>
       <label><input type="checkbox" checked /> Acondicionador</label>
@@ -29,19 +29,19 @@
       <label><input type="checkbox" checked /> Aceites</label>
       <label><input type="checkbox" checked /> Accesorios</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $15.000</label>
-      <label><input type="checkbox" /> $15.000 – $35.000</label>
-      <label><input type="checkbox" /> Más de $35.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $15.000</label>
+      <label><input type="checkbox" value="mid" /> $15.000 – $35.000</label>
+      <label><input type="checkbox" value="high" /> Más de $35.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
-        <option>Más recientes</option>
+        <option value="">Más vendidos</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="new">Más recientes</option>
       </select>
     </div>
   </aside>
@@ -50,7 +50,7 @@
     <p class="cat-count">Mostrando <strong>6</strong> productos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Shampoo" data-price="28000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0f2fe/0c4a6e?text=Shampoo" alt="Shampoo" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0f9ff/0369a1?text=Smooth+Hair+💧" alt="Shampoo look" />
@@ -67,7 +67,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Acondicionador" data-price="26000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Acondicionador" alt="Acondicionador" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=Silky+Hair+💜" alt="Acondicionador look" />
@@ -83,7 +83,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Mascarillas" data-price="32000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Mascarilla+Cap" alt="Mascarilla Capilar" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Deep+Repair+✨" alt="Mascarilla look" />
@@ -100,7 +100,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Aceites" data-price="22000" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Aceite+Cab" alt="Aceite Capilar" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Shine+On+🌟" alt="Aceite capilar look" />
@@ -121,6 +121,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>

@@ -59,6 +59,11 @@ function initApp() {
     window.initSearch();
   }
 
+  // ── Init filters (category pages only) ──
+  if (typeof window.initFilters === 'function') {
+    window.initFilters();
+  }
+
   // ── Sticky header shadow ──
   const header = document.getElementById('header');
   if (header) {

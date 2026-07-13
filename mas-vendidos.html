@@ -21,7 +21,7 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Categoría</h4>
       <label><input type="checkbox" checked /> Maquillaje</label>
       <label><input type="checkbox" checked /> Skincare</label>
@@ -29,19 +29,19 @@
       <label><input type="checkbox" checked /> Cabello</label>
       <label><input type="checkbox" checked /> Brochas</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $15.000</label>
-      <label><input type="checkbox" /> $15.000 – $30.000</label>
-      <label><input type="checkbox" /> Más de $30.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $15.000</label>
+      <label><input type="checkbox" value="mid" /> $15.000 – $30.000</label>
+      <label><input type="checkbox" value="high" /> Más de $30.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Mejor valorados</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
+        <option value="">Más vendidos</option>
+        <option value="rating">Mejor valorados</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
       </select>
     </div>
   </aside>
@@ -50,7 +50,7 @@
     <p class="cat-count">Mostrando <strong>12</strong> productos más vendidos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Maquillaje" data-price="32000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/7c3aed?text=Base+Mate" alt="Base Mate" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f3e8ff/6d28d9?text=Look+✨" alt="Base look" />
@@ -67,7 +67,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Maquillaje" data-price="17000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Corrector" alt="Corrector" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Cobertura+💫" alt="Corrector look" />
@@ -84,7 +84,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Maquillaje" data-price="49900" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Mystery+Box" alt="Mystery Box" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Sorpresa+🎁" alt="Mystery Box open" />
@@ -101,7 +101,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Skincare" data-price="21800" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0f2fe/0c4a6e?text=Hidratante+Perlas" alt="Hidratante Perlas" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0f9ff/0369a1?text=Glow+Skin+💧" alt="Hidratante look" />
@@ -118,7 +118,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Brochas" data-price="104000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Set+Brochas" alt="Set Brochas" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Pro+Brushes+🍉" alt="Brochas look" />
@@ -135,7 +135,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Skincare" data-price="19800" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Sérum+Aloe" alt="Sérum Aloe" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Fresh+Skin+🌿" alt="Sérum look" />
@@ -156,6 +156,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>

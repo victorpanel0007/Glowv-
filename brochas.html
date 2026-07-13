@@ -21,26 +21,26 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Tipo</h4>
       <label><input type="checkbox" checked /> Sets completos</label>
       <label><input type="checkbox" checked /> Brochas faciales</label>
       <label><input type="checkbox" checked /> Brochas para ojos</label>
       <label><input type="checkbox" checked /> Brochas individuales</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $30.000</label>
-      <label><input type="checkbox" /> $30.000 – $100.000</label>
-      <label><input type="checkbox" /> Más de $100.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $30.000</label>
+      <label><input type="checkbox" value="mid" /> $30.000 – $100.000</label>
+      <label><input type="checkbox" value="high" /> Más de $100.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
-        <option>Más recientes</option>
+        <option value="">Más vendidos</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="new">Más recientes</option>
       </select>
     </div>
   </aside>
@@ -49,7 +49,7 @@
     <p class="cat-count">Mostrando <strong>6</strong> productos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Brochas faciales" data-price="104000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Set+Sandía" alt="Set Brochas Sandía" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=10+Brochas+🍉" alt="Set look" />
@@ -66,7 +66,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Brochas faciales" data-price="90000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/be185d?text=Bubblegum+×10" alt="Brochas Bubblegum" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/9d174d?text=Pro+Look+💕" alt="Bubblegum look" />
@@ -82,7 +82,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Sets completos" data-price="184000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Candy+×30" alt="Brochas Candy" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=30+Brochas+🍭" alt="Candy look" />
@@ -99,7 +99,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Brochas individuales" data-price="60000" data-rating="4">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Sunshine+×10" alt="Brochas Sunshine" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Blend+☀️" alt="Sunshine look" />
@@ -115,7 +115,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Brochas para ojos" data-price="64000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/d1fae5/065f46?text=Eclipse+×10" alt="Brochas Eclipse" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/ecfdf5/047857?text=Eyes+Done+🖤" alt="Eclipse look" />
@@ -137,6 +137,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>

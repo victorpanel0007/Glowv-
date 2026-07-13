@@ -21,7 +21,7 @@
 <section class="cat-section container">
   <aside class="cat-filters">
     <h3>Filtrar por</h3>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="cat">
       <h4>Tipo</h4>
       <label><input type="checkbox" checked /> Cremas corporales</label>
       <label><input type="checkbox" checked /> Splashes</label>
@@ -29,19 +29,19 @@
       <label><input type="checkbox" checked /> Iluminadores</label>
       <label><input type="checkbox" checked /> Crema de manos</label>
     </div>
-    <div class="filter-group">
+    <div class="filter-group" data-filter="price">
       <h4>Precio</h4>
-      <label><input type="checkbox" /> Menos de $10.000</label>
-      <label><input type="checkbox" /> $10.000 – $25.000</label>
-      <label><input type="checkbox" /> Más de $25.000</label>
+      <label><input type="checkbox" value="low" /> Menos de $10.000</label>
+      <label><input type="checkbox" value="mid" /> $10.000 – $25.000</label>
+      <label><input type="checkbox" value="high" /> Más de $25.000</label>
     </div>
     <div class="filter-group">
       <h4>Ordenar</h4>
       <select class="filter-select">
-        <option>Más vendidos</option>
-        <option>Precio: menor a mayor</option>
-        <option>Precio: mayor a menor</option>
-        <option>Más recientes</option>
+        <option value="">Más vendidos</option>
+        <option value="asc">Precio: menor a mayor</option>
+        <option value="desc">Precio: mayor a menor</option>
+        <option value="new">Más recientes</option>
       </select>
     </div>
   </aside>
@@ -50,7 +50,7 @@
     <p class="cat-count">Mostrando <strong>8</strong> productos</p>
     <div class="products-grid-cat">
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Splashes" data-price="24000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef3c7/78350f?text=Splash+Ilum" alt="Splash Iluminador" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fffbeb/92400e?text=Body+Glow+✨" alt="Splash look" />
@@ -67,7 +67,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Splashes" data-price="22000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fce7f3/9d174d?text=Splash+Corporal" alt="Splash Corporal" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fdf2f8/831843?text=Fresh+Body+💧" alt="Splash corporal look" />
@@ -83,7 +83,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Cremas corporales" data-price="16000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/e0e7ff/3730a3?text=Crema+Corp" alt="Crema Corporal" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/eef2ff/4338ca?text=Soft+Skin+🧴" alt="Crema corporal look" />
@@ -100,7 +100,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Exfoliantes" data-price="36000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/dcfce7/166534?text=Exfoliante" alt="Exfoliante Corporal" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f0fdf4/14532d?text=Smooth+Skin+🌟" alt="Exfoliante look" />
@@ -116,7 +116,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Crema de manos" data-price="5400" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/fef9c3/854d0e?text=Crema+Manos" alt="Crema de Manos" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/fefce8/713f12?text=Hand+Care+🙌" alt="Crema manos look" />
@@ -132,7 +132,7 @@
         </div>
       </div>
 
-      <div class="pcard">
+      <div class="pcard" data-cat="Cremas corporales" data-price="19000" data-rating="5">
         <a href="#" class="pcard-img-wrap">
           <img class="pimg pimg-main" src="https://placehold.co/400x400/ede9fe/4c1d95?text=Hidratante+Corp" alt="Hidratante Corporal" />
           <img class="pimg pimg-hover" src="https://placehold.co/400x400/f5f3ff/3b0764?text=Velvet+Skin+💜" alt="Hidratante look" />
@@ -154,6 +154,7 @@
 </section>
 
 <div id="site-footer"></div>
+<script src="filters.js"></script>
 <script src="search.js"></script>
 <script src="components.js"></script>
 <script src="app.js"></script>
